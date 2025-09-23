@@ -8,6 +8,7 @@ import 'package:basic/container%20dialouge.dart';
 import 'package:basic/imageMterialappScaffold_Icon.dart';
 import 'package:basic/ios%20design.dart';
 import 'package:basic/Counter .dart';
+import 'package:basic/navigator.dart';
 import 'package:basic/project/WaterTracker.dart';
 import 'package:basic/project/WaterTracking.dart';
 import 'package:basic/test.dart';
@@ -60,7 +61,7 @@ class Myapp extends StatelessWidget {
       // ),
       // themeMode: ThemeMode.system,
 
-      home: const waterOfglss(),
+      home: const navigatorclass(),
     );
   }
 }
